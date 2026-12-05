@@ -1,3 +1,4 @@
+
 * {
     box-sizing: border-box;
 }
@@ -44,7 +45,7 @@ h1 {
     perspective: 800px;
 }
 
-carta {
+.carta {
     position: absolute;
     background: #fffaf5;
     width: 94%;
@@ -58,6 +59,7 @@ carta {
     box-shadow: 0 2px 8px #b77b8b55;
     overflow-y: auto;
 }
+
 .carta h2 {
     font-size: 19px;
     color: #a45e76;
@@ -114,7 +116,6 @@ carta {
 .abierta .carta {
     transform: translateY(-250px);
     z-index: 6;
-}
 }
 
 .abierta .corazon {
