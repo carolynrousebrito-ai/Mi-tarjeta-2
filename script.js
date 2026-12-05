@@ -11,3 +11,4 @@ boton.addEventListener("click", function() {
         boton.textContent = "Abrir mi carta 💌";
     }
 
+});
